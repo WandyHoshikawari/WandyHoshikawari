@@ -17,6 +17,6 @@
 ***
 <div align="center">
     <h3>Some of my stats! 📊</h3>
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=WandyHoshikawari&theme=material-palenight&hide_border=true&timezone=-5%3A00&date_format=j%20M%5B%20Y%5D&mode=weekly&exclude_days=Sun%2CSat&card_width=500" alt="GitHub Streak" />
+    <img src="https://github-readme-streak-stats.herokuapp.com?user=WandyHoshikawari&theme=material-palenight&hide_border=true&date_format=j%20M%5B%20Y%5D&mode=weekly&exclude_days=Sun%2CSat&card_width=500" alt="GitHub Streak" />
     <img src="https://github-stats-extended.vercel.app/api?username=WandyHoshikawari&theme=material-palenight&hide_border=true"/>
 </div>
